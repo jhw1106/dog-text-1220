@@ -1,4 +1,4 @@
-"""Write the one-line entry to /output/entry.txt."""
+"""Write the one-line dog-text entry to /output/entry.txt (UTF-8, one line)."""
 import os
 
 LINE = 'you left at 8:04 and it is now forever. I barked at the mailman, survived the vacuum, and your left shoe... we need to talk. bring floor chicken'
